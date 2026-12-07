@@ -90,7 +90,7 @@
 // P = (S + target )/2
 
 // So Count the number of subsets whose sum equals (S + target) / 2.
-
+// we need to find how many subsets has some of (S + target )/2
 class Solution {
     public int findTargetSumWays(int[] nums, int target) {
 
