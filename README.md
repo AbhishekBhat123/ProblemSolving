@@ -35,6 +35,7 @@
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/1636-sort-array-by-increasing-frequency) |
 | [3483-unique-3-digit-even-numbers](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/3483-unique-3-digit-even-numbers) |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## String
 |  |
 | ------- |
@@ -152,6 +153,7 @@
 | [3875-construct-uniform-parity-array-i](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/3904-smallest-stable-index-ii) |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Sorting
 |  |
 | ------- |
@@ -177,6 +179,7 @@
 | [1424-diagonal-traverse-ii](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/1424-diagonal-traverse-ii) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1710-maximum-units-on-a-truck](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/1710-maximum-units-on-a-truck) |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Matrix
 |  |
 | ------- |
@@ -276,6 +279,7 @@
 | ------- |
 | [0498-diagonal-traverse](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0498-diagonal-traverse) |
 | [0867-transpose-matrix](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0867-transpose-matrix) |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -285,6 +289,7 @@
 | [0912-sort-an-array](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0912-sort-an-array) |
 | [1046-last-stone-weight](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/1046-last-stone-weight) |
 | [1424-diagonal-traverse-ii](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/1424-diagonal-traverse-ii) |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Stack
 |  |
 | ------- |
@@ -414,6 +419,7 @@
 | [0347-top-k-frequent-elements](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0692-top-k-frequent-words) |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Quickselect
 |  |
 | ------- |
@@ -523,4 +529,8 @@
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0547-number-of-provinces) |
+## Ordered Set
+|  |
+| ------- |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 <!---LeetCode Topics End-->
