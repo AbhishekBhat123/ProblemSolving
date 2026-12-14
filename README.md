@@ -57,6 +57,7 @@
 | [0791-custom-sort-string](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0791-custom-sort-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0937-reorder-data-in-log-files](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0937-reorder-data-in-log-files) |
+| [1844-replace-all-digits-with-characters](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/1844-replace-all-digits-with-characters) |
 ## Sliding Window
 |  |
 | ------- |
