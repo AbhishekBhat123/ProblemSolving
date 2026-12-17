@@ -359,6 +359,7 @@
 | [0101-symmetric-tree](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0112-path-sum) |
+| [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0200-number-of-islands](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0547-number-of-provinces) |
@@ -373,6 +374,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0112-path-sum](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0112-path-sum) |
+| [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0200-number-of-islands](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0547-number-of-provinces) |
@@ -470,6 +472,7 @@
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
+| [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0206-reverse-linked-list](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0206-reverse-linked-list) |
 | [0622-design-circular-queue](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0622-design-circular-queue) |
 ## Bracket Sequences
@@ -484,6 +487,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0112-path-sum](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0112-path-sum) |
+| [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0226-invert-binary-tree](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0226-invert-binary-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0958-check-completeness-of-a-binary-tree) |
@@ -495,6 +499,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0112-path-sum](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0112-path-sum) |
+| [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0226-invert-binary-tree](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0226-invert-binary-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0958-check-completeness-of-a-binary-tree) |
