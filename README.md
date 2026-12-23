@@ -89,6 +89,7 @@
 | [0074-search-a-2d-matrix](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0078-subsets) |
+| [0118-pascals-triangle](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0118-pascals-triangle) |
 | [0128-longest-consecutive-sequence](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -237,6 +238,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0053-maximum-subarray) |
+| [0118-pascals-triangle](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0152-maximum-product-subarray) |
 | [0213-house-robber-ii](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0213-house-robber-ii) |
 | [0338-counting-bits](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/0338-counting-bits) |
