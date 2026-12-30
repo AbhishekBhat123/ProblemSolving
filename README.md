@@ -270,6 +270,7 @@
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [3345-smallest-divisible-digit-product-i](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/3871-count-commas-in-range-ii) |
@@ -355,6 +356,7 @@
 | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/2778-sum-of-squares-of-special-elements) |
+| [3345-smallest-divisible-digit-product-i](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/3483-unique-3-digit-even-numbers) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/AbhishekBhat123/ProblemSolving/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Depth-First Search
